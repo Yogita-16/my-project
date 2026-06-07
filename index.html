@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TaskFlow — To-Do App</title>
+  <link rel="stylesheet" href="src/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <div class="logo">
+        <span class="logo-icon">✓</span>
+        <span class="logo-text">TaskFlow</span>
+      </div>
+      <button id="themeBtn" class="theme-btn" aria-label="Toggle dark mode">Dark</button>
+    </header>
+    <main class="main">
+      <div class="hero">
+        <h1>Get things done.</h1>
+        <p class="hero-sub">Add your tasks below and stay on track.</p>
+      </div>
+      <div class="input-card">
+        <input type="text" id="taskInput" placeholder="What needs to be done?" />
+        <button id="addBtn">Add task</button>
+      </div>
+      <div class="stats" id="stats"></div>
+      <ul class="task-list" id="taskList"></ul>
+    </main>
+  </div>
+  <script src="src/app.js"></script>
+</body>
+</html>
